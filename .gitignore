@@ -1,0 +1,36 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Java/Kotlin build output
+build/
+bin/
+out/
+*.class
+
+# Gradle files
+.gradle/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Native build output
+*.o
+*.so
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing / release credentials
+*.jks
+*.keystore
+keystore.properties
