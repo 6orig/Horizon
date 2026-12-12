@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Horizon</string>
+    <string name="photo_mode">PHOTO</string>
+    <string name="video_mode">VIDEO</string>
+    <string name="shutter">Shutter</string>
+    <string name="flip_camera">Flip camera</string>
+    <string name="torch">Torch</string>
+    <string name="timer">Timer</string>
+</resources>
