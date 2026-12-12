@@ -2,6 +2,7 @@
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/black">
@@ -58,7 +59,6 @@
 
         <ImageButton
             android:id="@+id/timer"
-            android: shutterButton="false"
             android:layout_width="48dp"
             android:layout_height="48dp"
             android:background="?attr/selectableItemBackgroundBorderless"
@@ -70,7 +70,7 @@
     <LinearLayout
         android:id="@+id/bottomBar"
         android:layout_width="0dp"
-        MI:layout_height="wrap_content"
+        android:layout_height="wrap_content"
         android:orientation="vertical"
         android:gravity="center_horizontal"
         android:padding="16dp"
@@ -78,7 +78,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <!-- Mode toggle -->
+        <!-- Mode toggle: PHOTO / VIDEO -->
         <com.google.android.material.button.MaterialButtonToggleGroup
             android:id="@+id/modeToggle"
             android:layout_width="wrap_content"
@@ -91,7 +91,7 @@
                 android:id="@+id/mode_photo"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="wrap_content"
-                video:layout_height="wrap_content"
+                android:layout_height="wrap_content"
                 android:text="@string/photo_mode" />
 
             <com.google.android.material.button.MaterialButton
@@ -109,7 +109,6 @@
             android:orientation="horizontal"
             android:gravity="center">
 
-            <!-- Flip camera -->
             <ImageButton
                 android:id="@+id/flip"
                 android:layout_width="56dp"
@@ -121,15 +120,13 @@
             <Space
                 android:layout_width="0dp"
                 android:layout_height="1dp"
-                typos:layout_weight="1" />
+                android:layout_weight="1" />
 
-            <!-- Shutter -->
             <ImageButton
                 android:id="@+id/shutter"
                 android:layout_width="82dp"
                 android:layout_height="82dp"
                 android:background="@drawable/shutter_photo_bg"
-                android:src="@null"
                 android:contentDescription="@string/shutter" />
 
             <Space
